@@ -20,4 +20,4 @@
 
 ### Actividades complementarias
 
-* [**Línea de Tiempo — Congreso NEXT UTXJ 2025**](congreso/README.md) — Documentación y visualización cronológica de las actividades y ponencias del Congreso NEXT UTXJ 2025 
+* [**Línea de Tiempo — Congreso NEXT UTXJ 2025**](congreso/readme.md) — Documentación y visualización cronológica de las actividades y ponencias del Congreso NEXT UTXJ 2025 
