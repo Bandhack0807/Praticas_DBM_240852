@@ -17,3 +17,7 @@
 | 4 | [**Simulación del Proceso de Compras en BD de E-Commerce**](Practica%2004/readme.md) | Diseñar, implementar y ejecutar casos de prueba que simulen distintos escenarios del proceso de compra en una base de datos de comercio electrónico (*E-Commerce*), incluyendo la gestión de carritos, órdenes, pagos, inventario, cancelaciones y reembolsos mediante conexiones remotas. | 100 | Concluida |
 
 ---
+
+### Actividades complementarias
+
+* [**Línea de Tiempo — Congreso NEXT UTXJ 2025**](congreso/README.md) — Documentación y visualización cronológica de las actividades y ponencias del Congreso NEXT UTXJ 2025 
